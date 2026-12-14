@@ -1,0 +1,50 @@
+{
+  "hiperparametros": {
+    "learning_rate": 0.1778,
+    "max_leaf_nodes": 2
+  },
+  "auc_anidado": 0.7406507439868435,
+  "auc_anidado_desv": 0.020254234265924525,
+  "prueba_ajustado": {
+    "auc": 0.7110795137727222,
+    "exactitud_balanceada": 0.6469276235084198,
+    "sensibilidad_pobres": 0.6326530612244898,
+    "matriz_confusion": [
+      [
+        121,
+        62
+      ],
+      [
+        36,
+        62
+      ]
+    ]
+  },
+  "prueba_por_defecto": {
+    "auc": 0.6721311475409836,
+    "exactitud_balanceada": 0.6150328984052638,
+    "sensibilidad_pobres": 0.5306122448979592,
+    "matriz_confusion": [
+      [
+        128,
+        55
+      ],
+      [
+        46,
+        52
+      ]
+    ]
+  },
+  "importancia_top10": {
+    "cocina_gas_o_electrica": 0.03429984015464105,
+    "techo_concreto": 0.025915393479796253,
+    "miembros": 0.019585703133712464,
+    "personas_por_habitacion": 0.016277275937697448,
+    "piso_tierra": 0.01555983048957285,
+    "internet": 0.014744805025835436,
+    "sin_servicio_higienico": 0.011228207129846431,
+    "altitud": 0.009389985502397646,
+    "perceptores": 0.004893870116352509,
+    "tv_cable": 0.0036234712464220387
+  }
+}
