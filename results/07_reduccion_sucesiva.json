@@ -1,0 +1,16 @@
+{
+  "metodo": "Reducción sucesiva",
+  "mejores_parametros": {
+    "l2_regularization": 0.1622,
+    "learning_rate": 0.0383,
+    "max_leaf_nodes": 62,
+    "min_samples_leaf": 67,
+    "max_iter": 400
+  },
+  "auc_cv": 0.7246547361453073,
+  "combinaciones": 62,
+  "ajustes": 310,
+  "segundos": 12.707816500000263,
+  "iteraciones_totales": 20000,
+  "auc_prueba": 0.6892494702799152
+}

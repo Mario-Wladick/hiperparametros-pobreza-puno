@@ -1,0 +1,15 @@
+{
+  "metodo": "Aleatoria (25)",
+  "mejores_parametros": {
+    "l2_regularization": 0.0063,
+    "learning_rate": 0.0322,
+    "max_leaf_nodes": 3,
+    "min_samples_leaf": 38
+  },
+  "auc_cv": 0.7334274690237189,
+  "combinaciones": 25,
+  "ajustes": 125,
+  "segundos": 14.238586599999508,
+  "iteraciones_totales": 25000,
+  "auc_prueba": 0.7072599531615925
+}
