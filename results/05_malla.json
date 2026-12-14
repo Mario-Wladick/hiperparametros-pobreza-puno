@@ -1,0 +1,13 @@
+{
+  "metodo": "Malla 5 x 5",
+  "mejores_parametros": {
+    "learning_rate": 0.1778,
+    "max_leaf_nodes": 2
+  },
+  "auc_cv": 0.7377018984747176,
+  "combinaciones": 25,
+  "ajustes": 125,
+  "segundos": 13.627923300000475,
+  "iteraciones_totales": 25000,
+  "auc_prueba": 0.7110795137727222
+}
